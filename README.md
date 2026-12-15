@@ -69,14 +69,16 @@ python main.py
 ```
 
 ## نقشه راه (Roadmap)
-- [ ] راه‌اندازی حلقه دوربین، ROI و خاکستری‌سازی (فصل ۲ و ۸.۲.۲)
-- [ ] نرمال‌سازی نور و آستانه‌گذاری Otsu/ثابت (فصل ۴)
-- [ ] فیلتر Median و مورفولوژی Closing/Opening (فصل ۵ و ۶)
-- [ ] استخراج BLOB با Grass-Fire و انتخاب دست (فصل ۷.۱)
-- [ ] استخراج ویژگی‌های BLOB (فصل ۷.۲)
-- [ ] State Machine تشخیص اشاره و نگاشت اکشن‌ها + Cooldown
-- [ ] اتصال به اپ موسیقی از طریق توابع قابل‌ویرایش کاربر
-- [ ] حالت دیباگ/کالیبراسیون و نمایش ماسک و ویژگی‌ها
-- [ ] تست، اندازه‌گیری تاخیر و مستندسازی نهایی
+هر مورد به‌صورت یک Issue قابل تیک‌خوردن در [`docs/issues/`](docs/issues/README.md) نگهداری می‌شود. برای تیک زدن، `- [ ]` را به `- [x]` تغییر بده و Push کن.
+
+- [ ] [01 - راه‌اندازی حلقه دوربین، ROI و خاکستری‌سازی (فصل ۲ و ۸.۲.۲)](docs/issues/01-camera-roi-grayscale.md)
+- [ ] [02 - نرمال‌سازی نور و آستانه‌گذاری Otsu/ثابت (فصل ۴)](docs/issues/02-normalization-thresholding.md)
+- [ ] [03 - فیلتر Median و مورفولوژی Closing/Opening (فصل ۵ و ۶)](docs/issues/03-median-morphology.md)
+- [ ] [04 - استخراج BLOB با Grass-Fire و انتخاب دست (فصل ۷.۱)](docs/issues/04-blob-grassfire.md)
+- [ ] [05 - استخراج ویژگی‌های BLOB (فصل ۷.۲)](docs/issues/05-blob-features.md)
+- [ ] [06 - State Machine تشخیص اشاره و نگاشت اکشن‌ها + Cooldown](docs/issues/06-gesture-state-machine.md)
+- [ ] [07 - اتصال به اپ موسیقی از طریق توابع قابل‌ویرایش کاربر](docs/issues/07-music-app-integration.md)
+- [ ] [08 - حالت دیباگ/کالیبراسیون و نمایش ماسک و ویژگی‌ها](docs/issues/08-debug-calibration.md)
+- [ ] [09 - تست، اندازه‌گیری تاخیر و مستندسازی نهایی](docs/issues/09-testing-docs.md)
 
 </div>
