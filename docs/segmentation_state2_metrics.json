@@ -1,0 +1,357 @@
+{
+  "gray_otsu_threshold": 125,
+  "gray_otsu_inverted": {
+    "precision_vs_both_hands": 0.064,
+    "recall_both_hands": 0.751,
+    "recall_raised_hand": 0.557,
+    "recall_lower_hand": 1.0,
+    "foreground_pct": 61.0,
+    "best_component_iou_vs_raised": 0.026,
+    "best_component_iou_vs_lower": 0.038
+  },
+  "gray_morph_clean": {
+    "precision_vs_both_hands": 0.064,
+    "recall_both_hands": 0.762,
+    "recall_raised_hand": 0.577,
+    "recall_lower_hand": 1.0,
+    "foreground_pct": 62.1,
+    "best_component_iou_vs_raised": 0.027,
+    "best_component_iou_vs_lower": 0.037
+  },
+  "gray_largest_component": {
+    "precision_vs_both_hands": 0.064,
+    "recall_both_hands": 0.762,
+    "recall_raised_hand": 0.577,
+    "recall_lower_hand": 1.0,
+    "foreground_pct": 61.5,
+    "best_component_iou_vs_raised": 0.027,
+    "best_component_iou_vs_lower": 0.037
+  },
+  "normrgb_rule": {
+    "precision_vs_both_hands": 0.215,
+    "recall_both_hands": 0.648,
+    "recall_raised_hand": 0.593,
+    "recall_lower_hand": 0.717,
+    "foreground_pct": 15.6,
+    "best_component_iou_vs_raised": 0.388,
+    "best_component_iou_vs_lower": 0.38
+  },
+  "hsi_rule": {
+    "precision_vs_both_hands": 0.277,
+    "recall_both_hands": 0.584,
+    "recall_raised_hand": 0.502,
+    "recall_lower_hand": 0.69,
+    "foreground_pct": 10.9,
+    "best_component_iou_vs_raised": 0.428,
+    "best_component_iou_vs_lower": 0.427
+  },
+  "chroma_tight_frame1_trained": {
+    "precision_vs_both_hands": 0.227,
+    "recall_both_hands": 0.64,
+    "recall_raised_hand": 0.586,
+    "recall_lower_hand": 0.71,
+    "foreground_pct": 14.6,
+    "best_component_iou_vs_raised": 0.398,
+    "best_component_iou_vs_lower": 0.423
+  },
+  "mindistance_frame1_trained": {
+    "precision_vs_both_hands": 0.224,
+    "recall_both_hands": 0.376,
+    "recall_raised_hand": 0.457,
+    "recall_lower_hand": 0.271,
+    "foreground_pct": 8.7,
+    "best_component_iou_vs_raised": 0.38,
+    "best_component_iou_vs_lower": 0.205
+  },
+  "bayesian_frame1_trained": {
+    "precision_vs_both_hands": 0.184,
+    "recall_both_hands": 0.591,
+    "recall_raised_hand": 0.532,
+    "recall_lower_hand": 0.667,
+    "foreground_pct": 16.6,
+    "best_component_iou_vs_raised": 0.394,
+    "best_component_iou_vs_lower": 0.405
+  },
+  "normrgb_clean_components": {
+    "precision_vs_both_hands": 0.22,
+    "recall_both_hands": 0.656,
+    "recall_raised_hand": 0.595,
+    "recall_lower_hand": 0.733,
+    "foreground_pct": 15.4,
+    "best_component_iou_vs_raised": 0.388,
+    "best_component_iou_vs_lower": 0.392
+  },
+  "hsi_clean_components": {
+    "precision_vs_both_hands": 0.278,
+    "recall_both_hands": 0.597,
+    "recall_raised_hand": 0.523,
+    "recall_lower_hand": 0.692,
+    "foreground_pct": 11.1,
+    "best_component_iou_vs_raised": 0.431,
+    "best_component_iou_vs_lower": 0.427
+  },
+  "normrgb_largest_component": {
+    "precision_vs_both_hands": 0.0,
+    "recall_both_hands": 0.0,
+    "recall_raised_hand": 0.0,
+    "recall_lower_hand": 0.0,
+    "foreground_pct": 4.0,
+    "best_component_iou_vs_raised": 0.0,
+    "best_component_iou_vs_lower": 0.0
+  },
+  "normrgb_clean_components_list": [
+    {
+      "area": 763,
+      "box_xywh": [
+        65,
+        38,
+        29,
+        37
+      ],
+      "centroid_xy": [
+        79.0,
+        55.5
+      ],
+      "farthest_point_xy": [
+        68,
+        74
+      ],
+      "topmost_xy": [
+        76,
+        38
+      ],
+      "rightmost_xy": [
+        93,
+        50
+      ]
+    },
+    {
+      "area": 698,
+      "box_xywh": [
+        47,
+        87,
+        54,
+        33
+      ],
+      "centroid_xy": [
+        79.5,
+        105.8
+      ],
+      "farthest_point_xy": [
+        47,
+        101
+      ],
+      "topmost_xy": [
+        73,
+        87
+      ],
+      "rightmost_xy": [
+        100,
+        111
+      ]
+    },
+    {
+      "area": 646,
+      "box_xywh": [
+        132,
+        88,
+        28,
+        32
+      ],
+      "centroid_xy": [
+        148.6,
+        106.1
+      ],
+      "farthest_point_xy": [
+        132,
+        119
+      ],
+      "topmost_xy": [
+        153,
+        88
+      ],
+      "rightmost_xy": [
+        159,
+        88
+      ]
+    },
+    {
+      "area": 630,
+      "box_xywh": [
+        16,
+        33,
+        43,
+        38
+      ],
+      "centroid_xy": [
+        40.3,
+        53.4
+      ],
+      "farthest_point_xy": [
+        16,
+        64
+      ],
+      "topmost_xy": [
+        46,
+        33
+      ],
+      "rightmost_xy": [
+        58,
+        44
+      ]
+    },
+    {
+      "area": 219,
+      "box_xywh": [
+        112,
+        0,
+        26,
+        13
+      ],
+      "centroid_xy": [
+        125.3,
+        4.3
+      ],
+      "farthest_point_xy": [
+        112,
+        0
+      ],
+      "topmost_xy": [
+        112,
+        0
+      ],
+      "rightmost_xy": [
+        137,
+        0
+      ]
+    }
+  ],
+  "hsi_clean_components_list": [
+    {
+      "area": 591,
+      "box_xywh": [
+        132,
+        89,
+        28,
+        31
+      ],
+      "centroid_xy": [
+        148.4,
+        107.1
+      ],
+      "farthest_point_xy": [
+        132,
+        119
+      ],
+      "topmost_xy": [
+        153,
+        89
+      ],
+      "rightmost_xy": [
+        159,
+        95
+      ]
+    },
+    {
+      "area": 571,
+      "box_xywh": [
+        64,
+        89,
+        36,
+        31
+      ],
+      "centroid_xy": [
+        82.2,
+        106.5
+      ],
+      "farthest_point_xy": [
+        98,
+        119
+      ],
+      "topmost_xy": [
+        75,
+        89
+      ],
+      "rightmost_xy": [
+        99,
+        110
+      ]
+    },
+    {
+      "area": 421,
+      "box_xywh": [
+        67,
+        39,
+        20,
+        29
+      ],
+      "centroid_xy": [
+        75.7,
+        54.0
+      ],
+      "farthest_point_xy": [
+        80,
+        39
+      ],
+      "topmost_xy": [
+        75,
+        39
+      ],
+      "rightmost_xy": [
+        86,
+        61
+      ]
+    },
+    {
+      "area": 412,
+      "box_xywh": [
+        22,
+        38,
+        36,
+        28
+      ],
+      "centroid_xy": [
+        40.9,
+        53.4
+      ],
+      "farthest_point_xy": [
+        22,
+        63
+      ],
+      "topmost_xy": [
+        45,
+        38
+      ],
+      "rightmost_xy": [
+        57,
+        49
+      ]
+    },
+    {
+      "area": 139,
+      "box_xywh": [
+        113,
+        0,
+        20,
+        12
+      ],
+      "centroid_xy": [
+        123.2,
+        3.5
+      ],
+      "farthest_point_xy": [
+        113,
+        0
+      ],
+      "topmost_xy": [
+        113,
+        0
+      ],
+      "rightmost_xy": [
+        132,
+        0
+      ]
+    }
+  ],
+  "note": "State 2 is not hand-only: both thumbs-up hands, face/body, and a foreground arm are visible."
+}
