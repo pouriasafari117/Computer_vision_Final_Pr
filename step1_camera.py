@@ -1,8 +1,8 @@
-# Step 1 - Camera capture
+# Step 1 - Camera capture, ROI, and gray image
 
-# 1. Open the laptop camera and request YUYV at 640x480 and 30 FPS.
-# 2. Check the real format and size, and fall back to MJPG only if YUYV fails.
-# 3. Expose simple helpers so main.py can open the camera and read frames.
+# 1. Open the camera with YUYV at 640x480 and 30 FPS.
+# 2. Read each frame, undo the mirror effect, and crop the center ROI.
+# 3. Convert the ROI to gray so later steps need less work.
 
 import cv2
 
@@ -10,6 +10,9 @@ WIDTH = 640
 HEIGHT = 480
 FPS = 30
 MIN_FPS = 25
+
+ROI_WIDTH = 320
+ROI_HEIGHT = 320
 
 
 def open_camera(camera_index=0):
@@ -51,6 +54,19 @@ def actual_camera_values(camera):
 
 def read_frame(camera):
     ok, frame = camera.read()
+
     if not ok:
         return None
-    return frame
+
+    return cv2.flip(frame, 1)
+
+
+def crop_roi(frame):
+    height, width = frame.shape[:2]
+    x = (width - ROI_WIDTH) // 2
+    y = (height - ROI_HEIGHT) // 2
+    return frame[y:y + ROI_HEIGHT, x:x + ROI_WIDTH]
+
+
+def to_gray(frame):
+    return cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
