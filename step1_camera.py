@@ -1,7 +1,7 @@
 # Step 1 - Camera capture, resize, and gray image
 
 # 1. Open the camera with YUYV at 640x480 and request 30 FPS.
-# 2. Read each frame, undo the mirror effect, and resize it to 320x240.
+# 2. Read each frame, undo the mirror effect, and resize it to 160x120.
 # 3. Convert the small frame to gray so later steps need less work.
 
 import cv2
@@ -10,8 +10,8 @@ WIDTH = 640
 HEIGHT = 480
 FPS = 30  # requested rate; lower real FPS is acceptable
 
-PROCESS_WIDTH = 320
-PROCESS_HEIGHT = 240
+PROCESS_WIDTH = 160
+PROCESS_HEIGHT = 120
 
 
 def open_camera(camera_index=0):
