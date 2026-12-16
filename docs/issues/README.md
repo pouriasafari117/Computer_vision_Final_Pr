@@ -9,7 +9,7 @@
 
 | # | Issue | وضعیت | وابسته به |
 |---|---|---|---|
-| 01 | [راه‌اندازی دوربین، ROI و خاکستری‌سازی](01-camera-roi-grayscale.md) | - [ ] | — |
+| 01 | [راه‌اندازی دوربین، کوچک‌سازی و خاکستری‌سازی](01-camera-resize-grayscale.md) | - [ ] | — |
 | 02 | [نرمال‌سازی نور و آستانه‌گذاری](02-normalization-thresholding.md) | - [ ] | 01 |
 | 03 | [فیلتر Median و مورفولوژی](03-median-morphology.md) | - [ ] | 02 |
 | 04 | [استخراج BLOB با Grass-Fire و انتخاب دست](04-blob-grassfire.md) | - [ ] | 03 |

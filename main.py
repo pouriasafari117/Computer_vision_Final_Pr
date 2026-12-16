@@ -1,15 +1,15 @@
 # Step 1 - Main program
 
 # 1. Open the camera and show the unmirrored live image.
-# 2. Crop the center ROI and show its gray version.
+# 2. Resize every frame to 320x240 and show its gray version.
 # 3. Quit with q, Esc, or by closing either window.
 
 import cv2
 
-from step1_camera import crop_roi, open_camera, read_frame, to_gray
+from step1_camera import open_camera, read_frame, resize_frame, to_gray
 
 CAMERA_WINDOW = "GestureMusic - Camera"
-ROI_WINDOW = "GestureMusic - ROI Gray"
+PROCESS_WINDOW = "GestureMusic - Processed Gray"
 
 
 def window_closed(window_name):
@@ -26,17 +26,17 @@ def main():
             print("Frame could not be read.")
             break
 
-        roi = crop_roi(frame)
-        gray = to_gray(roi)
+        small = resize_frame(frame)
+        gray = to_gray(small)
 
         cv2.imshow(CAMERA_WINDOW, frame)
-        cv2.imshow(ROI_WINDOW, gray)
+        cv2.imshow(PROCESS_WINDOW, gray)
 
         key = cv2.waitKey(1) & 0xFF
         if key in (27, ord("q")):
             break
 
-        if window_closed(CAMERA_WINDOW) or window_closed(ROI_WINDOW):
+        if window_closed(CAMERA_WINDOW) or window_closed(PROCESS_WINDOW):
             break
 
     camera.release()

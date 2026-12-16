@@ -1,8 +1,8 @@
-# Step 1 - Camera capture, ROI, and gray image
+# Step 1 - Camera capture, resize, and gray image
 
 # 1. Open the camera with YUYV at 640x480 and request 30 FPS.
-# 2. Read each frame, undo the mirror effect, and crop the center ROI.
-# 3. Convert the ROI to gray so later steps need less work.
+# 2. Read each frame, undo the mirror effect, and resize it to 320x240.
+# 3. Convert the small frame to gray so later steps need less work.
 
 import cv2
 
@@ -10,8 +10,8 @@ WIDTH = 640
 HEIGHT = 480
 FPS = 30  # requested rate; lower real FPS is acceptable
 
-ROI_WIDTH = 320
-ROI_HEIGHT = 320
+PROCESS_WIDTH = 320
+PROCESS_HEIGHT = 240
 
 
 def open_camera(camera_index=0):
@@ -61,11 +61,8 @@ def read_frame(camera):
     return cv2.flip(frame, 1)
 
 
-def crop_roi(frame):
-    height, width = frame.shape[:2]
-    x = (width - ROI_WIDTH) // 2
-    y = (height - ROI_HEIGHT) // 2
-    return frame[y:y + ROI_HEIGHT, x:x + ROI_WIDTH]
+def resize_frame(frame):
+    return cv2.resize(frame, (PROCESS_WIDTH, PROCESS_HEIGHT))
 
 
 def to_gray(frame):
