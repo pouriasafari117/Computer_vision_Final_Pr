@@ -68,6 +68,9 @@ pip install opencv-python numpy
 python main.py
 ```
 
+## مستندات تصمیمات مراحل
+تصمیم‌های فنی هر مرحله (متد، دلیل، گزینه‌های دیگر و وضعیت) در [`docs/STEP_DECISIONS.md`](docs/STEP_DECISIONS.md) نگهداری می‌شود و پس از هر مرحله به‌روزرسانی می‌شود.
+
 ## نقشه راه (Roadmap)
 هر مورد به‌صورت یک Issue قابل تیک‌خوردن در [`docs/issues/`](docs/issues/README.md) نگهداری می‌شود. برای تیک زدن، `- [ ]` را به `- [x]` تغییر بده و Push کن.
 
