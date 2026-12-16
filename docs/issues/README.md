@@ -14,7 +14,7 @@
 | 03 | [فیلتر Median و مورفولوژی](03-median-morphology.md) | - [ ] | 02 |
 | 04 | [استخراج BLOB با Grass-Fire و انتخاب دست](04-blob-grassfire.md) | - [ ] | 03 |
 | 05 | [استخراج ویژگی‌های BLOB](05-blob-features.md) | - [ ] | 04 |
-| 06 | [State Machine تشخیص اشاره و نگاشت اکشن‌ها](06-gesture-state-machine.md) | - [ ] | 05 |
+| 06 | [تشخیص چهار علامت ایستا و نگاشت اکشن‌ها](06-gesture-state-machine.md) | - [ ] | 05 |
 | 07 | [اتصال به اپ موسیقی](07-music-app-integration.md) | - [ ] | 06 |
 | 08 | [حالت دیباگ و کالیبراسیون](08-debug-calibration.md) | - [ ] | 03 |
 | 09 | [تست، اندازه‌گیری تاخیر و مستندسازی](09-testing-docs.md) | - [ ] | 01 تا 08 |

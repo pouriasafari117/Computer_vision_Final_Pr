@@ -1,6 +1,6 @@
 # Step 1 - Camera capture, ROI, and gray image
 
-# 1. Open the camera with YUYV at 640x480 and 30 FPS.
+# 1. Open the camera with YUYV at 640x480 and request 30 FPS.
 # 2. Read each frame, undo the mirror effect, and crop the center ROI.
 # 3. Convert the ROI to gray so later steps need less work.
 
@@ -8,8 +8,7 @@ import cv2
 
 WIDTH = 640
 HEIGHT = 480
-FPS = 30
-MIN_FPS = 25
+FPS = 30  # requested rate; lower real FPS is acceptable
 
 ROI_WIDTH = 320
 ROI_HEIGHT = 320
@@ -26,13 +25,14 @@ def open_camera(camera_index=0):
     use_format(camera, chosen_format)
     width, height, fps = actual_camera_values(camera)
 
-    if width != WIDTH or height != HEIGHT or fps < MIN_FPS:
-        print("YUYV did not reach 640x480@30. Trying MJPG...")
+    if width != WIDTH or height != HEIGHT:
+        print("YUYV did not give 640x480. Trying MJPG...")
         chosen_format = "MJPG"
         use_format(camera, chosen_format)
         width, height, fps = actual_camera_values(camera)
 
     print("Camera ready:", chosen_format, width, "x", height, "at", round(fps, 1), "FPS")
+    print("Low FPS is fine: one still frame is enough for a sign.")
     return camera
 
 
