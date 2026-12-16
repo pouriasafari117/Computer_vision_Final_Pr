@@ -33,31 +33,40 @@ def gamma_correct(gray):
 
 
 def otsu_threshold(gray):
+    # Same simple incremental method as in the course notebook (training.ipynb):
+    # walk all 256 thresholds, move one gray level at a time from class 1 to
+    # class 0, and keep the threshold with the largest between-class variance.
     histogram = np.bincount(gray.ravel(), minlength=256)
     total_pixels = gray.size
-    total_sum = np.dot(np.arange(256), histogram)
 
-    count_back = 0
-    sum_back = 0
-    best_variance = -1
+    total_sum = 0
+    for level in range(256):
+        total_sum += level * histogram[level]
+
+    count0 = 0
+    sum0 = 0
+    best_score = -1
     best_threshold = 0
 
     for threshold in range(256):
-        count_back += histogram[threshold]
-        sum_back += threshold * histogram[threshold]
-        count_front = total_pixels - count_back
+        count0 += histogram[threshold]
+        sum0 += threshold * histogram[threshold]
 
-        if count_back == 0 or count_front == 0:
+        count1 = total_pixels - count0
+        sum1 = total_sum - sum0
+
+        if count0 == 0 or count1 == 0:
             continue
 
-        mean_back = sum_back / count_back
-        mean_front = (total_sum - sum_back) / count_front
-        weight_back = count_back / total_pixels
-        weight_front = count_front / total_pixels
-        variance = weight_back * weight_front * (mean_back - mean_front) ** 2
+        weight0 = count0 / total_pixels
+        weight1 = count1 / total_pixels
+        mean0 = sum0 / count0
+        mean1 = sum1 / count1
 
-        if variance > best_variance:
-            best_variance = variance
+        score = weight0 * weight1 * (mean0 - mean1) ** 2
+
+        if score > best_score:
+            best_score = score
             best_threshold = threshold
 
     return best_threshold
